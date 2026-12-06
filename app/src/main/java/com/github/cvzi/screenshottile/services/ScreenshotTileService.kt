@@ -141,7 +141,7 @@ class ScreenshotTileService : TileService(),
                 // only matters for native method because it's too fast.
                 Handler(Looper.getMainLooper()).postDelayed({
                     App.getInstance().takeScreenshotFromTileService(this)
-                }, 700)
+                }, 300)
             } else {
                 App.getInstance().takeScreenshotFromTileService(this)
             }
